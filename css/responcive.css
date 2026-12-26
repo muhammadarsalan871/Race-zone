@@ -1,0 +1,675 @@
+ @media (max-width: 1024px) {
+     .wrapper {
+         width: 100%;
+     }
+
+     .b-headding h1 {
+         font-size: 20px;
+         line-height: 28px;
+     }
+
+     .main-headding h1 {
+         font-size: 46px;
+         line-height: 56px;
+     }
+
+     .future-section-card a {
+         font-size: 32px;
+     }
+
+     .future-section-card h1 {
+         font-size: 16px;
+         text-align: center;
+     }
+
+     .b-headding-2 h1 {
+         font-size: 18px;
+         line-height: 26px;
+     }
+
+     .up-comming-section-main-headding h1 {
+         font-size: 46px;
+         line-height: 56px;
+     }
+
+     .up-comming-section-list ul {
+         gap: 10px;
+     }
+
+     .race-catagory-card-headding p {
+         font-size: 14px;
+         line-height: 20px;
+     }
+
+     .race-catagory-card-headding h1 {
+         font-size: 24px;
+         line-height: 30px;
+     }
+
+     .race-catagory-card-icon a {
+         font-size: 16px;
+     }
+
+     .more-than-a-sport-content-main-headding h1 {
+         font-size: 46px;
+         line-height: 56px;
+     }
+
+     .more-than-a-sport {
+         min-height: 400px;
+     }
+
+     .our-future-content-main-headding h1 {
+         font-size: 46px;
+         line-height: 56px;
+     }
+
+     .our-future-card {
+         gap: 10px;
+     }
+
+     .shop-now {
+         min-height: 400px;
+     }
+
+     .shop-now-content-h1 h1 {
+         font-size: 46px;
+         line-height: 56px;
+     }
+
+     .shop-now-content-p p {
+         font-size: 16px;
+         line-height: 26px;
+     }
+
+     .shop-now-content-cta button {
+         font-size: 15px;
+     }
+
+     .card-section-overlay-h1 h1 {
+         font-size: 20px;
+         line-height: 26px;
+     }
+
+     .card-section-overlay {
+         gap: 10px;
+     }
+
+     .form-row-content-headding-row-h1 h1 {
+         font-size: 34px;
+         line-height: 44px;
+     }
+
+     .form-row-content-headding-row-h1 p {
+         font-size: 16px;
+         line-height: 26px;
+     }
+
+     .form-row-content-input button {
+         font-size: 18px;
+     }
+
+     .form-row-content-input button::after {
+         font-size: 18px;
+
+     }
+
+     .logo-tag {
+         margin-top: -17px;
+     }
+
+     .logo-tag p {
+         font-size: 16px;
+     }
+
+     .footer-nav h1,
+     .footer-links h1 {
+         font-size: 24px;
+         line-height: 34px;
+     }
+
+     .footer-nav ul li a {
+         font-size: 16px;
+         line-height: 20px;
+     }
+
+     .race-event-headding {
+         flex-wrap: wrap;
+         gap: 40px;
+     }
+
+     .race-event-card-row {
+         flex-wrap: wrap;
+     }
+
+     .overlay {
+         width: 45%;
+     }
+
+     .race-event {
+         gap: 40px;
+     }
+
+     .product-section-row {
+         flex-wrap: wrap;
+     }
+
+     .product-section-card {
+         width: 45%;
+     }
+
+     .product-section-list ul {
+         flex-wrap: wrap;
+     }
+     .customer-support {
+        flex-wrap: wrap;
+     }
+     .customer-support-card {
+        width: 45%;
+     }
+     .customer-support-card:nth-child(2){
+        border: none;
+     }
+     .about-section-img img {
+        height: 420px;
+     }
+ }
+
+ @media (max-width: 768px) {
+     .nav {
+         display: none;
+     }
+
+     .logo {
+         width: 50%;
+     }
+
+     .cta {
+         width: 30%;
+     }
+
+     .bar {
+         display: flex;
+     }
+
+     .b-headding h1 {
+         font-size: 18px;
+         line-height: 28px;
+     }
+
+     .main-headding h1 {
+         font-size: 36px;
+         line-height: 46px;
+     }
+
+     .main-headding p {
+         font-size: 16px;
+         line-height: 26px;
+     }
+
+     .hero-cta button {
+         font-size: 14px;
+     }
+
+     .hero-cta-btn a {
+         font-size: 16px;
+     }
+
+     .up-comming-section-main-headding h1 {
+         font-size: 36px;
+         line-height: 46px;
+     }
+
+     .up-comming-section-list ul li p {
+         font-size: 14px;
+         line-height: 24px;
+     }
+
+     .b-headding-2 h1 {
+         font-size: 16px;
+         line-height: 26px;
+     }
+
+     .race-catagory-card-row {
+         flex-wrap: wrap;
+     }
+
+     .more-than-a-sport-content-main-headding h1 {
+         font-size: 36px;
+         line-height: 46px;
+     }
+
+     .more-than-a-sport-content-main-headding p {
+         font-size: 16px;
+         line-height: 26px;
+         padding-top: 15px;
+     }
+
+     .more-than-a-sport-content-cta button {
+         font-size: 15px;
+     }
+
+     .our-future-content-main-headding h1 {
+         font-size: 36px;
+         line-height: 46px;
+     }
+
+     .shop-now-content-h1 h1 {
+         font-size: 36px;
+         line-height: 46px;
+     }
+
+     .form-row-content-headding-row-h1 h1 {
+         font-size: 28px;
+         line-height: 38px;
+     }
+
+     .form-row-content-headding-row-icon a {
+         font-size: 34px;
+     }
+
+     .form-row-content-input input,
+     .form-row-content-input button {
+         height: 60px;
+     }
+
+     .footer-top {
+         flex-wrap: wrap;
+     }
+
+     .logo-section {
+         width: 45%;
+     }
+
+     .footer-nav {
+         width: 45%;
+     }
+
+     .footer-links {
+         width: 45%;
+     }
+
+     .footer-bottom-col-1 h2,
+     .footer-bottom-col-2 h2 {
+         font-size: 16px;
+     }
+
+     .overlay {
+         width: 100%;
+     }
+
+     .race-main-headding-h1 h1 {
+         font-size: 36px;
+         line-height: 46px;
+     }
+
+     .race-event-list ul li a {
+         font-size: 14px;
+     }
+
+     .event-section-list ul {
+         flex-wrap: wrap;
+     }
+
+     .card-row {
+         flex-wrap: wrap;
+     }
+         .about-section-img img {
+        height: auto;
+    }
+    .about-section {
+        flex-wrap: wrap;
+    }
+ }
+
+ @media (max-width: 425px) {
+     .cta button {
+         display: none;
+     }
+
+     .logo {
+         width: 90%;
+     }
+
+     .bar {
+         width: 10%;
+     }
+
+     .b-headding h1 {
+         font-size: 16px;
+         line-height: 26px;
+     }
+
+     .main-headding h1 {
+         font-size: 28px;
+         line-height: 38px;
+     }
+
+     .hero-cta {
+         flex-wrap: wrap;
+     }
+
+     .hero-cta-btn {
+         padding: 0;
+     }
+
+     .future-section {
+         flex-wrap: wrap;
+     }
+
+     .future-section-card {
+         width: 45%;
+     }
+
+     .future-section-card:nth-child(3) {
+         border: none;
+     }
+
+     .up-comming-section-main-headding h1 {
+         font-size: 28px;
+         line-height: 38px;
+     }
+
+     .up-comming-section {
+         flex-wrap: wrap;
+         flex-direction: column-reverse;
+     }
+
+     .race-catagory-headding {
+         flex-wrap: wrap;
+     }
+
+     .race-catagory-cta button {
+         background-color: var(--white-color);
+         border-radius: 30px;
+         color: #E31E2B;
+     }
+
+     .more-than-a-sport-content {
+         width: 100%;
+     }
+
+     .more-than-a-sport-content-main-headding h1 {
+         font-size: 28px;
+         line-height: 38px;
+     }
+
+     .more-than-a-sport-content-main-headding p {
+         padding-top: 10px;
+     }
+
+     .our-future-content-main-headding h1 {
+         font-size: 28px;
+         line-height: 38px;
+     }
+
+     .our-future-card {
+         width: 100%;
+     }
+
+     .shop-now-content-h1 h1 {
+         font-size: 28px;
+         line-height: 38px;
+     }
+
+     .form-row-content-headding-row-h1 h1 {
+         font-size: 24px;
+         line-height: 30px;
+     }
+
+     .form-row-content-headding-row-h1 {
+         gap: 10px;
+     }
+
+     .form-row-content-headding-row {
+         flex-direction: column;
+         gap: 10px;
+     }
+
+     .form-row-content-input {
+         flex-wrap: wrap;
+     }
+
+     .form-row-content-input input {
+         width: 100%;
+         height: 50px;
+         font-size: 14px;
+     }
+
+     .form-row-content-input button {
+         height: 50px;
+         width: 100%;
+         font-size: 14px;
+     }
+
+     .logo-section {
+         width: 100%;
+     }
+
+     .footer-nav {
+         width: 100%;
+     }
+
+     .footer-links {
+         width: 100%;
+     }
+
+     .footer-bottom {
+         flex-wrap: wrap;
+         gap: 10px;
+     }
+
+     .footer-bottom-col-2 {
+         justify-content: start;
+     }
+
+     .race-event-card {
+         flex-wrap: wrap;
+         gap: 15px;
+     }
+
+     .card-headding-h1 h1 {
+         font-size: 22px;
+     }
+
+     .r-hero-section {
+         max-height: 460px;
+     }
+
+     .hero-headding {
+         height: auto;
+         gap: 10px;
+     }
+
+     .race-event-list ul {
+         flex-wrap: wrap;
+         gap: 30px;
+     }
+
+     .race-event-list ul li {
+         width: 45%;
+     }
+
+     .event-section-list ul li a {
+         font-size: 12px;
+     }
+
+     .card-content-h1 h1 {
+         font-size: 20px;
+     }
+
+     .headding-tag button {
+         font-size: 14px;
+     }
+
+     .product-section-card {
+         width: 100%;
+     }
+         .customer-support-card {
+        width: 100%;
+        border: none;
+    }
+    
+ }
+
+ @media (max-width: 375px) {
+     .bar a {
+         font-size: 18px;
+         padding: 4px 10px;
+     }
+
+     .main-headding h1,
+     .up-comming-section-main-headding h1,
+     .more-than-a-sport-content-main-headding,
+     .our-future-content-main-headding h1 {
+         font-size: 24px;
+         line-height: 30px;
+     }
+
+     .b-headding-2 h1 {
+         font-size: 14px;
+         line-height: 26px;
+     }
+
+     .b-headding h1 {
+         font-size: 14px;
+         line-height: 26px;
+     }
+
+     .future-section-card {
+         width: 100%;
+         border: none;
+     }
+
+     .our-future-card-h1 h1 {
+         font-size: 20px;
+         line-height: 28px;
+     }
+
+     .race-catagory-card-headding h1 {
+         font-size: 20px;
+         line-height: 30px;
+     }
+
+     .race-catagory-card-icon a {
+         width: 38px;
+         height: 38px;
+     }
+
+     .footer-nav h1,
+     .footer-links h1 {
+         font-size: 20px;
+         line-height: 28px;
+     }
+
+     .footer-nav ul li a {
+         font-size: 14px;
+         line-height: 20px;
+     }
+
+     .footer-links ul {
+         gap: 10px;
+     }
+
+     .footer-links ul li a {
+         font-size: 20px;
+     }
+
+     .event-section-list ul li {
+         width: 100%;
+     }
+
+     /* .overlay-2 {
+        height: 300px;
+     }
+     .card {
+        height: 300px;
+     } */
+     .product-section-card-content-h1 h1 {
+         font-size: 20px;
+     }
+
+     .product-section-card {
+         min-height: 250px;
+     }
+     .about-section-content-h1-headding h1 {
+    font-size: 24px;
+    line-height: 34px;
+     }
+     .about-section-content-h1-para p {
+    font-size: 14px;
+    line-height: 24px;
+     }
+     .customer-support-card-icon a {
+    color: var(--white-color);
+    font-size: 34px;
+}
+ }
+
+ @media (max-width: 320px) {
+
+     .mobile-nav {
+         width: 300px;
+     }
+
+     .our-future-card-h1 h1 {
+         font-size: 18px;
+         line-height: 28px;
+     }
+
+     .our-future-card-p p {
+         font-size: 14px;
+         line-height: 24px;
+     }
+
+     .card-section,
+     .race-catagory-card {
+         min-height: 300px;
+     }
+
+     .card-section-overlay-h1 h1 {
+         font-size: 18px;
+         line-height: 26px;
+     }
+
+     .card-section-overlay-p p {
+         font-size: 12px;
+         line-height: 22px;
+     }
+
+     .form-row-content-headding-row-h1 h1 {
+         font-size: 20px;
+         line-height: 28px;
+     }
+
+     .form-row-content-headding-row-h1 p {
+         font-size: 14px;
+         line-height: 24px;
+     }
+
+     .race-main-headding-h1 h1 {
+         font-size: 29px;
+         line-height: 36px;
+     }
+
+     .card-headding-h1 h1 {
+         font-size: 18px;
+         line-height: 28px;
+     }
+
+     .card-content-h2 h2,
+     .card-content-p p {
+         font-size: 14px;
+     }
+
+     .card-content-h1 h1 {
+         font-size: 16px;
+     }
+
+     .headding-tag button::before {
+         font-size: 16px;
+     }
+     .customer-support-card-content h1 {
+    font-size: 15px;
+     }
+ }
